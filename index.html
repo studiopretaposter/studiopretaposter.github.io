@@ -471,11 +471,6 @@ figcaption{margin-top:12px;font-weight:700;font-size:15px;color:var(--ink)}
 
 <script>
 (function(){var n=document.getElementById('snav');function f(){n.classList.toggle('on',scrollY>520)}addEventListener('scroll',f,{passive:true});f();})();
-(function(){var end=new Date('2026-12-01T00:00:00+01:00').getTime(),el=document.getElementById('cd');
-function t(){var d=end-Date.now();if(d<=0){el.textContent='';return}
-var j=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
-el.textContent='Plus que '+j+' j '+h+' h '+m+' min';}
-t();setInterval(t,30000);})();
 </script>
 <style>#ck{font-size:13px!important;line-height:1.4!important;max-width:420px!important;padding:12px 14px!important;font-size:13px!important;border-radius:14px!important}
 #ck p{margin:0 0 8px!important}
